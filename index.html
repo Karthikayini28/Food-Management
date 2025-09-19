@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Food Management App</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="container">
+    <h2 id="title">Login</h2>
+
+    <div id="auth-section">
+      <input type="text" id="username" placeholder="Username" />
+      <input type="password" id="password" placeholder="Password" />
+      <button onclick="handleAuth()" id="auth-btn">Login</button>
+      <p>
+        <span id="toggle-msg">Don't have an account?</span>
+        <button onclick="toggleAuthMode()" id="toggle-btn">Sign Up</button>
+      </p>
+    </div>
+
+    <div id="dashboard" style="display:none;">
+      <h2>Welcome, <span id="loggedUser"></span>!</h2>
+      <button onclick="logout()">Logout</button>
+
+      <h3>Add Food</h3>
+      <input type="text" id="foodName" placeholder="Food Name" />
+      <input type="text" id="foodDesc" placeholder="Description" />
+      <input type="number" id="foodPrice" placeholder="Price" />
+      <button onclick="addFood()">Add</button>
+
+      <h3>Your Food Items</h3>
+      <ul id="foodList"></ul>
+    </div>
+  </div>
+
+  <script src="script1.js"></script>
+</body>
+</html>

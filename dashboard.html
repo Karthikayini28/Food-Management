@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h2>Welcome, <span id="userDisplay"></span></h2>
+    <button onclick="logout()">Logout</button>
+
+    <h3>Add Food</h3>
+    <input type="text" id="foodName" placeholder="Food Name" />
+    <input type="text" id="foodDesc" placeholder="Description" />
+    <input type="number" id="foodPrice" placeholder="Price" />
+    <button onclick="addFood()">Add Food</button>
+
+    <h3>Food List</h3>
+    <ul id="foodList"></ul>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
